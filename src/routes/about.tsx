@@ -44,18 +44,18 @@ const team: ReadonlyArray<{
     image: lakshmanPhoto,
   },
   {
-    name: "Atul Sinha",
-    role: "Co Founder",
-    email: "atul@macrowdigital.com",
-    linkedin: "https://www.linkedin.com/in/atulsinhaa/",
-    image: atulPhoto,
-  },
-  {
     name: "Honey Sinha",
-    role: "Director, Lead Strategist",
+    role: "Co-Founder",
     email: "honey@macrowdigital.com",
     linkedin: "https://www.linkedin.com/in/the-honey-sinha/",
     image: honeyPhoto,
+  },
+  {
+    name: "Atul Sinha",
+    role: "Design Director",
+    email: "atul@macrowdigital.com",
+    linkedin: "https://www.linkedin.com/in/atulsinhaa/",
+    image: atulPhoto,
   },
 
   {
